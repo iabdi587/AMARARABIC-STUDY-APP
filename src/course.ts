@@ -79,15 +79,44 @@ export const topics: Topic[] = [
 شَوَّالٌ|Shawwal|shawwālun
 ذُو الْقَعْدَةِ|Dhu al-Qadah|dhū al-qaʿdah
 ذُو الْحِجَّةِ|Dhu al-Hijjah|dhū al-ḥijjah`)},
-{id:6,title:'People & entities',arabic:'الْكَائِنَاتُ',lessons:'06',page:54,worksheet:56,answer:61,description:'Name the people and things around you.',words:make(6,'People',`رَجُلٌ|Man|rajulun
-اِمْرَأَةٌ|Woman|imraʾatun
-وَلَدٌ|Boy|waladun
-بِنْتٌ|Girl|bintun
-طِفْلٌ|Child|ṭiflun
-أَبٌ|Father|abun
-أُمٌّ|Mother|ummun
-أَخٌ|Brother|akhun
-أُخْتٌ|Sister|ukhtun`)},
+{id:6,title:'Living things & objects',arabic:'الْكَائِنَاتُ',lessons:'06',page:54,worksheet:56,answer:61,description:'Explore living things, plants, liquids, and everyday objects around you.',words:[...make(6,'Living things',`إِنْسَانٌ|Human|insānun`),...make(6,'Animals',`حَيَوَانٌ|Animal|ḥayawānun
+أَرْنَبٌ|Rabbit|arnabun
+كَلْبٌ|Dog|kalbun
+عُصْفُورٌ|Sparrow|ʿuṣfūrun
+قِطَّةٌ|Cat|qiṭṭatun
+زَرَافَةٌ|Giraffe|zarāfatun
+أَسَدٌ|Lion|asadun
+حِصَانٌ|Horse|ḥiṣānun
+سَمَكَةٌ|Fish|samakatun
+فَهْدٌ|Cheetah|fahdun
+فِيلٌ|Elephant|fīlun`),...make(6,'Plants',`نَبَاتٌ|Plant|nabātun
+نَخْلَةٌ|Date tree|nakhlatun
+بَرْسِيمٌ|Alfalfa|barsīmun
+جَزَرٌ|Carrot|jazarun
+فُولٌ|Beans|fūlun
+شَجَرَةٌ|Tree|shajaratun
+وَرْدَةٌ|Rose|wardatun`),...make(6,'Insects',`حَشَرَاتٌ|Insects|ḥasharātun
+نَحْلَةٌ|Bee|naḥlatun
+عَنْكَبُوتٌ|Spider|ʿankabūtun
+بَرْغُوثٌ|Flea|barghūthun
+نَمْلَةٌ|Ant|namlatun
+جَرَادٌ|Locust|jarādun
+صُرْصُورٌ|Cockroach|ṣurṣūrun
+دَبُّورٌ|Wasp|dabbūrun`),...make(6,'Liquids',`عَسَلٌ|Honey|ʿasalun
+لَبَنٌ|Milk|labanun
+قَهْوَةٌ|Coffee|qahwatun
+مَاءٌ|Water|māʾun
+شَايٌ|Tea|shāyun
+عَصِيرٌ|Juice|ʿaṣīrun`),...make(6,'Objects',`سَرِيرٌ|Bed|sarīrun
+مِرْآةٌ|Mirror|mirʾātun
+بَابٌ|Door|bābun
+مِنْضَدَةٌ|Desk|minḍadatun
+حَاسُوبٌ|Computer|ḥāsūbun
+مَكْتَبَةٌ|Library|maktabatun
+لُعْبَةٌ|Toy|luʿbatun
+كُرْسِيٌّ|Chair|kursiyyun
+هَاتِفٌ|Telephone|hātifun
+ثَلَّاجَةٌ|Fridge|thallājatun`)]},
 {id:7,title:'Getting to know each other',arabic:'التَّعَارُفُ',lessons:'07–08',page:66,worksheet:72,answer:84,description:'Begin a conversation, ask questions, and introduce yourself.',words:make(7,'Conversation',`السَّلَامُ عَلَيْكُمْ|Peace be upon you|as-salāmu ʿalaykum
 وَعَلَيْكُمُ السَّلَامُ|And upon you be peace|wa ʿalaykumu s-salāmu
 مَا|What|mā

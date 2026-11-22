@@ -59,4 +59,49 @@ export const wordAudio: Readonly<Partial<Record<string, number>>> = {
   '2-Fundamentals-27': require('../assets/audio/level-1/numbers/800.mp3'), // Eight hundred
   '2-Fundamentals-28': require('../assets/audio/level-1/numbers/900.mp3'), // Nine hundred
   '2-Fundamentals-29': require('../assets/audio/level-1/numbers/million.mp3'), // One million
+
+  // Living things & objects
+  '6-Living things-0': require('../assets/audio/level-1/living-things/human.mp3'), // Human
+  '6-Animals-0': require('../assets/audio/level-1/living-things/animal.mp3'), // Animal
+  '6-Animals-1': require('../assets/audio/level-1/living-things/rabbit.mp3'), // Rabbit
+  '6-Animals-2': require('../assets/audio/level-1/living-things/dog.mp3'), // Dog
+  '6-Animals-3': require('../assets/audio/level-1/living-things/sparrow.mp3'), // Sparrow
+  '6-Animals-4': require('../assets/audio/level-1/living-things/cat.mp3'), // Cat
+  '6-Animals-5': require('../assets/audio/level-1/living-things/giraff.mp3'), // Giraffe
+  '6-Animals-6': require('../assets/audio/level-1/living-things/lion.mp3'), // Lion
+  '6-Animals-7': require('../assets/audio/level-1/living-things/horse.mp3'), // Horse
+  '6-Animals-8': require('../assets/audio/level-1/living-things/fish.mp3'), // Fish
+  '6-Animals-9': require('../assets/audio/level-1/living-things/leapord.mp3'), // Cheetah
+  '6-Animals-10': require('../assets/audio/level-1/living-things/elephant.mp3'), // Elephant
+  '6-Plants-0': require('../assets/audio/level-1/living-things/plants.mp3'), // Plant
+  '6-Plants-1': require('../assets/audio/level-1/living-things/date-tree.mp3'), // Date tree
+  '6-Plants-2': require('../assets/audio/level-1/living-things/alfalfa-2.mp3'), // Alfalfa
+  '6-Plants-3': require('../assets/audio/level-1/living-things/carrot-2.mp3'), // Carrot
+  '6-Plants-4': require('../assets/audio/level-1/living-things/beans.mp3'), // Beans
+  '6-Plants-5': require('../assets/audio/level-1/living-things/tree-3.mp3'), // Tree
+  '6-Plants-6': require('../assets/audio/level-1/living-things/rose.mp3'), // Rose
+  '6-Insects-0': require('../assets/audio/level-1/living-things/insects.mp3'), // Insects
+  '6-Insects-1': require('../assets/audio/level-1/living-things/bee.mp3'), // Bee
+  '6-Insects-2': require('../assets/audio/level-1/living-things/spider.mp3'), // Spider
+  '6-Insects-3': require('../assets/audio/level-1/living-things/flea.mp3'), // Flea
+  '6-Insects-4': require('../assets/audio/level-1/living-things/ant.mp3'), // Ant
+  '6-Insects-5': require('../assets/audio/level-1/living-things/locust2.mp3'), // Locust
+  '6-Insects-6': require('../assets/audio/level-1/living-things/cockroach.mp3'), // Cockroach
+  '6-Insects-7': require('../assets/audio/level-1/living-things/wasp.mp3'), // Wasp
+  '6-Liquids-0': require('../assets/audio/level-1/living-things/honey.mp3'), // Honey
+  '6-Liquids-1': require('../assets/audio/level-1/living-things/milk.mp3'), // Milk
+  '6-Liquids-2': require('../assets/audio/level-1/living-things/coffe.mp3'), // Coffee
+  '6-Liquids-3': require('../assets/audio/level-1/living-things/water.mp3'), // Water
+  '6-Liquids-4': require('../assets/audio/level-1/living-things/tea.mp3'), // Tea
+  '6-Liquids-5': require('../assets/audio/level-1/living-things/Juice.mp3'), // Juice
+  '6-Objects-0': require('../assets/audio/level-1/living-things/bed.mp3'), // Bed
+  '6-Objects-1': require('../assets/audio/level-1/living-things/mirror.mp3'), // Mirror
+  '6-Objects-2': require('../assets/audio/level-1/living-things/door.mp3'), // Door
+  '6-Objects-3': require('../assets/audio/level-1/living-things/desk.mp3'), // Desk
+  '6-Objects-4': require('../assets/audio/level-1/living-things/computer.mp3'), // Computer
+  '6-Objects-5': require('../assets/audio/level-1/living-things/library.mp3'), // Library
+  '6-Objects-6': require('../assets/audio/level-1/living-things/toy.mp3'), // Toy
+  '6-Objects-7': require('../assets/audio/level-1/living-things/chair.mp3'), // Chair
+  '6-Objects-8': require('../assets/audio/level-1/living-things/telephone.mp3'), // Telephone
+  '6-Objects-9': require('../assets/audio/level-1/living-things/fridge.mp3'), // Fridge
 };

@@ -102,12 +102,14 @@ export const topics: Topic[] = [
 نَمْلَةٌ|Ant|namlatun
 جَرَادٌ|Locust|jarādun
 صُرْصُورٌ|Cockroach|ṣurṣūrun
-دَبُّورٌ|Wasp|dabbūrun`),...make(6,'Liquids',`عَسَلٌ|Honey|ʿasalun
+دَبُّورٌ|Wasp|dabbūrun`),...make(6,'Liquids',`سَوَائِلُ|Liquids|sawāʾilu
+عَسَلٌ|Honey|ʿasalun
 لَبَنٌ|Milk|labanun
 قَهْوَةٌ|Coffee|qahwatun
 مَاءٌ|Water|māʾun
 شَايٌ|Tea|shāyun
-عَصِيرٌ|Juice|ʿaṣīrun`),...make(6,'Objects',`سَرِيرٌ|Bed|sarīrun
+عَصِيرٌ|Juice|ʿaṣīrun`),...make(6,'Objects',`جَمَادٌ|Objects|jumādun
+سَرِيرٌ|Bed|sarīrun
 مِرْآةٌ|Mirror|mirʾātun
 بَابٌ|Door|bābun
 مِنْضَدَةٌ|Desk|minḍadatun

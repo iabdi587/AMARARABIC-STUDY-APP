@@ -60,6 +60,15 @@ export const wordAudio: Readonly<Partial<Record<string, number>>> = {
   '2-Fundamentals-28': require('../assets/audio/level-1/numbers/900.mp3'), // Nine hundred
   '2-Fundamentals-29': require('../assets/audio/level-1/numbers/million.mp3'), // One million
 
+  // Days of the week
+  '4-Days-0': require('../assets/audio/level-1/days-of-the-week/sunday.mp3'), // Sunday
+  '4-Days-1': require('../assets/audio/level-1/days-of-the-week/Monday.mp3'), // Monday
+  '4-Days-2': require('../assets/audio/level-1/days-of-the-week/Tuesday.mp3'), // Tuesday
+  '4-Days-3': require('../assets/audio/level-1/days-of-the-week/wendnesday.mp3'), // Wednesday
+  '4-Days-4': require('../assets/audio/level-1/days-of-the-week/Thursday.mp3'), // Thursday
+  '4-Days-5': require('../assets/audio/level-1/days-of-the-week/Friday.mp3'), // Friday
+  '4-Days-6': require('../assets/audio/level-1/days-of-the-week/saturday.mp3'), // Saturday
+
   // Living things & objects
   '6-Living things-0': require('../assets/audio/level-1/living-things/human.mp3'), // Human
   '6-Animals-0': require('../assets/audio/level-1/living-things/animal.mp3'), // Animal

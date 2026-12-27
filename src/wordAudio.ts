@@ -69,6 +69,20 @@ export const wordAudio: Readonly<Partial<Record<string, number>>> = {
   '4-Days-5': require('../assets/audio/level-1/days-of-the-week/Friday.mp3'), // Friday
   '4-Days-6': require('../assets/audio/level-1/days-of-the-week/saturday.mp3'), // Saturday
 
+  // Months of the year
+  '5-Hijri months-0': require('../assets/audio/level-1/Months-of-the-year/Muharram.mp3'), // Muharram
+  '5-Hijri months-1': require('../assets/audio/level-1/Months-of-the-year/Safar.mp3'), // Safar
+  '5-Hijri months-2': require('../assets/audio/level-1/Months-of-the-year/Rabi al-Awwal.mp3'), // Rabi al-Awwal
+  '5-Hijri months-3': require('../assets/audio/level-1/Months-of-the-year/Rabi al-Akhir.mp3'), // Rabi al-Akhir
+  '5-Hijri months-4': require('../assets/audio/level-1/Months-of-the-year/Jumada al-Ula.mp3'), // Jumada al-Ula
+  '5-Hijri months-5': require('../assets/audio/level-1/Months-of-the-year/Jumada al-Akhirah.mp3'), // Jumada al-Akhirah
+  '5-Hijri months-6': require('../assets/audio/level-1/Months-of-the-year/rajab.mp3'), // Rajab
+  '5-Hijri months-7': require('../assets/audio/level-1/Months-of-the-year/Shaban.mp3'), // Shaban
+  '5-Hijri months-8': require('../assets/audio/level-1/Months-of-the-year/Ramadan.mp3'), // Ramadan
+  '5-Hijri months-9': require('../assets/audio/level-1/Months-of-the-year/shawwal.mp3'), // Shawwal
+  '5-Hijri months-10': require('../assets/audio/level-1/Months-of-the-year/Dhu al-Qadah.mp3'), // Dhu al-Qadah
+  '5-Hijri months-11': require('../assets/audio/level-1/Months-of-the-year/ Dhu al-Hijjah.mp3'), // Dhu al-Hijjah
+
   // Living things & objects
   '6-Living things-0': require('../assets/audio/level-1/living-things/human.mp3'), // Human
   '6-Animals-0': require('../assets/audio/level-1/living-things/animal.mp3'), // Animal

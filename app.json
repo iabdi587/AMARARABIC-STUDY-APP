@@ -6,11 +6,6 @@
     "orientation": "default",
     "userInterfaceStyle": "dark",
     "scheme": "amarstudy",
-    "splash": {
-      "image": "./assets/icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#0F1829"
-    },
     "assetBundlePatterns": [
       "**/*"
     ],
@@ -26,7 +21,10 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#0F1829"
-      }
+      },
+      "permissions": [
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
     },
     "web": {
       "bundler": "metro",
@@ -44,8 +42,25 @@
           "recordAudioAndroid": false
         }
       ],
-      "expo-asset"
+      "expo-asset",
+      "expo-sharing",
+      "expo-status-bar",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#0F1829",
+          "imageWidth": 200
+        }
+      ]
     ],
-    "icon": "./assets/icon.png"
+    "icon": "./assets/icon.png",
+    "extra": {
+      "eas": {
+        "projectId": "deb37fbc-17c6-4e9d-ad62-2cfa4b49c9d6"
+      }
+    }
   }
 }

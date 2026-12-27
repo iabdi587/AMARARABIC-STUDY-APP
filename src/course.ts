@@ -1,6 +1,6 @@
-export type Word = { id: string; arabic: string; english: string; transliteration: string; group: string };
+export type Word = { id: string; arabic: string; english: string; transliteration: string; group: string; symbol?: string };
 export type Topic = { id: number; title: string; arabic: string; lessons: string; page: number; worksheet?: number; answer?: number; description: string; words: Word[] };
-const make = (topic: number, group: string, lines: string): Word[] => lines.trim().split('\n').map((line, i) => {const [arabic, english, transliteration] = line.split('|');return {id:`${topic}-${group}-${i}`,arabic,english,transliteration,group};});
+const make = (topic: number, group: string, lines: string): Word[] => lines.trim().split('\n').map((line, i) => {const [arabic, english, transliteration, symbol] = line.split('|');return symbol?{id:`${topic}-${group}-${i}`,arabic,english,transliteration,group,symbol}:{id:`${topic}-${group}-${i}`,arabic,english,transliteration,group};});
 export const topics: Topic[] = [
 {id:1,title:'Body parts',arabic:'جِسْمُ الْإِنْسَانِ',lessons:'01',page:7,worksheet:10,answer:11,description:'Start with the words closest to you. Learn the body, one word at a time.',words:[...make(1,'Head',`رَأْسٌ|Head|raʾsun
 شَعْرٌ|Hair|shaʿrun
@@ -23,36 +23,36 @@ export const topics: Topic[] = [
 رُكْبَةٌ|Knee|rukbatun
 سَاقٌ|Shin|sāqun
 قَدَمٌ|Foot|qadamun`)]},
-{id:2,title:'Numbers',arabic:'الْأَرْقَامُ',lessons:'02',page:12,worksheet:18,answer:25,description:'Build your confidence with numbers, from zero to a million.',words:make(2,'Fundamentals',`صِفْرٌ|Zero|ṣifrun
-وَاحِدٌ|One|wāḥidun
-اِثْنَانِ|Two|ithnāni
-ثَلَاثَةٌ|Three|thalāthatun
-أَرْبَعَةٌ|Four|arbaʿatun
-خَمْسَةٌ|Five|khamsatun
-سِتَّةٌ|Six|sittatun
-سَبْعَةٌ|Seven|sabʿatun
-ثَمَانِيَةٌ|Eight|thamāniyatun
-تِسْعَةٌ|Nine|tisʿatun
-عَشَرَةٌ|Ten|ʿasharatun
-عِشْرُونَ|Twenty|ʿishrūna
-ثَلَاثُونَ|Thirty|thalāthūna
-أَرْبَعُونَ|Forty|arbaʿūna
-خَمْسُونَ|Fifty|khamsūna
-سِتُّونَ|Sixty|sittūna
-سَبْعُونَ|Seventy|sabʿūna
-ثَمَانُونَ|Eighty|thamānūna
-تِسْعُونَ|Ninety|tisʿūna
-مِائَةٌ|One hundred|miʾatun
-أَلْفٌ|One thousand|alfun
-مِائَتَانِ|Two hundred|miʾatāni
-ثَلَاثُمِائَة|Three hundred|thalāthumiʾah
-أَرْبَعُمِائَة|Four hundred|arbaʿumiʾah
-خَمْسُمِائَة|Five hundred|khamsumiʾah
-سِتُّمِائَة|Six hundred|sittumiʾah
-سَبْعُمِائَة|Seven hundred|sabʿumiʾah
-ثَمَانِمِائَة|Eight hundred|thamānimiʾah
-تِسْعُمِائَة|Nine hundred|tisʿumiʾah
-مِلْيُونٌ|One million|milyūnun`)},
+{id:2,title:'Numbers',arabic:'الْأَرْقَامُ',lessons:'02',page:12,worksheet:18,answer:25,description:'Build your confidence with numbers, from zero to a million.',words:make(2,'Fundamentals',`صِفْرٌ|Zero|ṣifrun|٠
+وَاحِدٌ|One|wāḥidun|١
+اِثْنَانِ|Two|ithnāni|٢
+ثَلَاثَةٌ|Three|thalāthatun|٣
+أَرْبَعَةٌ|Four|arbaʿatun|٤
+خَمْسَةٌ|Five|khamsatun|٥
+سِتَّةٌ|Six|sittatun|٦
+سَبْعَةٌ|Seven|sabʿatun|٧
+ثَمَانِيَةٌ|Eight|thamāniyatun|٨
+تِسْعَةٌ|Nine|tisʿatun|٩
+عَشَرَةٌ|Ten|ʿasharatun|١٠
+عِشْرُونَ|Twenty|ʿishrūna|٢٠
+ثَلَاثُونَ|Thirty|thalāthūna|٣٠
+أَرْبَعُونَ|Forty|arbaʿūna|٤٠
+خَمْسُونَ|Fifty|khamsūna|٥٠
+سِتُّونَ|Sixty|sittūna|٦٠
+سَبْعُونَ|Seventy|sabʿūna|٧٠
+ثَمَانُونَ|Eighty|thamānūna|٨٠
+تِسْعُونَ|Ninety|tisʿūna|٩٠
+مِائَةٌ|One hundred|miʾatun|١٠٠
+أَلْفٌ|One thousand|alfun|١٬٠٠٠
+مِائَتَانِ|Two hundred|miʾatāni|٢٠٠
+ثَلَاثُمِائَة|Three hundred|thalāthumiʾah|٣٠٠
+أَرْبَعُمِائَة|Four hundred|arbaʿumiʾah|٤٠٠
+خَمْسُمِائَة|Five hundred|khamsumiʾah|٥٠٠
+سِتُّمِائَة|Six hundred|sittumiʾah|٦٠٠
+سَبْعُمِائَة|Seven hundred|sabʿumiʾah|٧٠٠
+ثَمَانِمِائَة|Eight hundred|thamānimiʾah|٨٠٠
+تِسْعُمِائَة|Nine hundred|tisʿumiʾah|٩٠٠
+مِلْيُونٌ|One million|milyūnun|١٬٠٠٠٬٠٠٠`)},
 {id:3,title:'Telling the time',arabic:'السَّاعَةُ',lessons:'03',page:28,worksheet:30,answer:39,description:'Read the clock and talk about the time in Arabic.',words:make(3,'Time',`سَاعَةٌ|Hour / clock|sāʿatun
 دَقِيقَةٌ|Minute|daqīqatun
 ثَانِيَةٌ|Second|thāniyatun
@@ -67,7 +67,7 @@ export const topics: Topic[] = [
 الْخَمِيسُ|Thursday|al-khamīsu
 الْجُمُعَةُ|Friday|al-jumuʿatu
 السَّبْتُ|Saturday|as-sabtu`)},
-{id:5,title:'Months of the year',arabic:'أَشْهُرُ السَّنَةِ',lessons:'05',page:46,worksheet:48,answer:51,description:'Explore the Hijri and Gregorian calendars in your notes.',words:make(5,'Hijri months',`مُحَرَّمٌ|Muharram|muḥarramun
+{id:5,title:'Months of the year',arabic:'الشُّهُورُ',lessons:'05',page:46,worksheet:48,answer:51,description:'Explore the Hijri and Gregorian calendars in your notes.',words:make(5,'Hijri months',`مُحَرَّمٌ|Muharram|muḥarramun
 صَفَرٌ|Safar|ṣafarun
 رَبِيعُ الْأَوَّلِ|Rabi al-Awwal|rabīʿu al-awwali
 رَبِيعُ الْآخِرِ|Rabi al-Akhir|rabīʿu al-ākhiri
@@ -119,7 +119,7 @@ export const topics: Topic[] = [
 كُرْسِيٌّ|Chair|kursiyyun
 هَاتِفٌ|Telephone|hātifun
 ثَلَّاجَةٌ|Fridge|thallājatun`)]},
-{id:7,title:'Getting to know each other',arabic:'التَّعَارُفُ',lessons:'07–08',page:66,worksheet:72,answer:84,description:'Begin a conversation, ask questions, and introduce yourself.',words:make(7,'Conversation',`السَّلَامُ عَلَيْكُمْ|Peace be upon you|as-salāmu ʿalaykum
+{id:7,title:'Getting to know each other',arabic:'التَّعَارُفُ',lessons:'07–08',page:66,worksheet:72,answer:84,description:'Greetings, questions, responses, connectors, continents, countries, nationalities, and exercise terms.',words:[...make(7,'Conversation',`السَّلَامُ عَلَيْكُمْ|Peace be upon you|as-salāmu ʿalaykum
 وَعَلَيْكُمُ السَّلَامُ|And upon you be peace|wa ʿalaykumu s-salāmu
 مَا|What|mā
 مَنْ|Who|man
@@ -130,7 +130,120 @@ export const topics: Topic[] = [
 كَمْ|How many / how much|kam
 لِمَاذَا|Why|limādhā
 اِسْمِي|My name|ismī
-شُكْرًا|Thank you|shukran`)},
+شُكْرًا|Thank you|shukran
+أَنَا|I / me|anā`),...make(7,'Questions',`مَاذَا|What (with verbs)|mādhā
+أَيٌّ|Which|ayyun
+هَلْ|Question particle (is / do / are)|hal
+هَلْ أَنْتَ|Are you…? (m.)|hal anta`),...make(7,'Responses',`اِسْمُكَ|Your name|ismuka
+عَفْوًا|Excuse me / you're welcome|ʿafwan
+حَالُكَ|How are you (your state)|ḥāluka
+نَعَمْ|Yes|naʿam
+لَا|No|lā
+خَيْرٌ|Good|khayrun
+أَنَا بِخَيْرٍ|I am well|anā bi-khayrin
+الْحَمْدُ لِلَّهِ|Praise be to God|al-ḥamdu lillāhi`),...make(7,'Connectors',`وَ|And|wa
+أَوْ|Or|aw
+لٰكِنْ|But|lākin
+ثُمَّ|Then|thumma
+فَ|So / then|fa
+أَيْضًا|Also / too|ayḍan
+مَعَ|With|maʿa
+بَعْدَ|After|baʿda
+قَبْلَ|Before|qabla`),...make(7,'Continents & directions',`قَارَّةٌ|Continent|qārrah
+قَارَّاتٌ|Continents|qārrāt
+إِفْرِيقِيَا|Africa|ifrīqiyā
+آسِيَا|Asia|āsiyā
+أُورُوبَّا|Europe|ūrūbbā
+أَمْرِيكَا الشَّمَالِيَّةُ|North America|amrīkā ash-shamāliyyah
+أَمْرِيكَا الْجَنُوبِيَّةُ|South America|amrīkā al-janūbiyyah
+أُسْتُرَالِيَا|Australia|usturāliyā
+الْقَارَّةُ الْقُطْبِيَّةُ الْجَنُوبِيَّةُ|Antarctica|al-qārrah al-quṭbiyyah al-janūbiyyah
+شَرْقٌ|East|sharq
+غَرْبٌ|West|gharb
+شَمَالٌ|North|shamāl
+جَنُوبٌ|South|janūb`),...make(7,'Countries',`إِنْجِلْتِرَا|England|injiltirā
+بِرِيطَانِيَا|Britain|birīṭāniyā
+فَرَنْسَا|France|faransā
+أَلْمَانِيَا|Germany|almāniyā
+إِسْبَانِيَا|Spain|isbāniyā
+إِيطَالِيَا|Italy|īṭāliyā
+هُولَنْدَا|Netherlands|hūlandā
+رُوسِيَا|Russia|rūsiyā
+الصِّينُ|China|aṣ-ṣīn
+الْيَابَانُ|Japan|al-yābān
+بَاكِسْتَانُ|Pakistan|bākistān
+الْهِنْدُ|India|al-hind
+بَنْغْلَادِيشُ|Bangladesh|banghlādīsh
+إِنْدُونِيسِيَا|Indonesia|indūnīsiyā
+مَالِيزِيَا|Malaysia|mālīziyā
+إِيرَانُ|Iran|īrān
+الْعِرَاقُ|Iraq|al-ʿirāq
+تُرْكِيَا|Turkey|turkiyā
+أَفْغَانِسْتَانُ|Afghanistan|afghānistān
+أُوزْبَكِسْتَانُ|Uzbekistan|ūzbakistān
+السُّعُودِيَّةُ|Saudi Arabia|as-suʿūdiyyah
+الْيَمَنُ|Yemen|al-yaman
+عُمَانُ|Oman|ʿumān
+مِصْرُ|Egypt|miṣr
+السُّودَانُ|Sudan|as-sūdān
+الصُّومَالُ|Somalia|aṣ-ṣūmāl
+لِيبِيَا|Libya|lībiyā
+نِيجِيرِيَا|Nigeria|nījīriyā
+جَنُوبُ إِفْرِيقِيَا|South Africa|janūb ifrīqiyā
+أَمْرِيكَا|America|amrīkā
+كَنَدَا|Canada|kanadā
+الْمَكْسِيكُ|Mexico|al-maksīk
+الْبَرَازِيلُ|Brazil|al-barāzīl`),...make(7,'Nationalities',`إِنْجِلِيزِيٌّ|English|injilīzī
+بِرِيطَانِيٌّ|British|birīṭānī
+فَرَنْسِيٌّ|French|faransī
+أَلْمَانِيٌّ|German|almānī
+إِسْبَانِيٌّ|Spanish|isbānī
+إِيطَالِيٌّ|Italian|īṭālī
+هُولَنْدِيٌّ|Dutch|hūlandī
+رُوسِيٌّ|Russian|rūsī
+صِينِيٌّ|Chinese|ṣīnī
+يَابَانِيٌّ|Japanese|yābānī
+بَاكِسْتَانِيٌّ|Pakistani|bākistānī
+هِنْدِيٌّ|Indian|hindī
+بَنْغْلَادِيشِيٌّ|Bangladeshi|banghlādīshī
+إِنْدُونِيسِيٌّ|Indonesian|indūnīsī
+مَالِيزِيٌّ|Malaysian|mālīzī
+إِيرَانِيٌّ|Iranian|īrānī
+عِرَاقِيٌّ|Iraqi|ʿirāqī
+تُرْكِيٌّ|Turkish|turkī
+أَفْغَانِيٌّ|Afghan|afghānī
+أُوزْبَكِيٌّ|Uzbek|ūzbakī
+سُعُودِيٌّ|Saudi|suʿūdī
+يَمَنِيٌّ|Yemeni|yamanī
+عُمَانِيٌّ|Omani|ʿumānī
+مِصْرِيٌّ|Egyptian|miṣrī
+سُودَانِيٌّ|Sudanese|sūdānī
+صُومَالِيٌّ|Somali|ṣūmālī
+لِيبِيٌّ|Libyan|lībī
+نِيجِيرِيٌّ|Nigerian|nījīrī
+جَنُوبُ إِفْرِيقِيٍّ|South African|janūb ifrīqī
+أَمْرِيكِيٌّ|American|amrīkī
+كَنَدِيٌّ|Canadian|kanadī
+مَكْسِيكِيٌّ|Mexican|maksīkī
+بَرَازِيلِيٌّ|Brazilian|barāzīlī
+أُسْتُرَالِيٌّ|Australian|usturālī`),...make(7,'Exercise terms',`طَالِبٌ|Student|ṭālib
+مُدَرِّسٌ|Teacher|mudarris
+صَدِيقٌ|Friend|ṣadīq
+عَدُوٌّ|Enemy|ʿaduww
+تَدْرِيبٌ|Exercise|tadrīb
+قَرَأَ|To read|qaraʾa
+كَتَبَ|To write|kataba
+أَجَابَ|To answer|ajāba
+صِلْ|Connect|ṣil
+بَدَّلَ|Replace|baddala
+سُؤَالٌ|Question|suʾāl
+مِثَالٌ|Example|mithāl
+فِقْرَةٌ|Paragraph|fiqrah
+عَنْ|About|ʿan
+كَمَا|Like / as|kamā`),...make(7,'Pronouns',`أَنْتَ|You (m.)|anta
+أَنْتِ|You (f.)|anti
+هُوَ|He|huwa
+هِيَ|She|hiya`)]},
 {id:9,title:'Nouns in the classroom',arabic:'أَسْمَاءُ حُجْرَةِ الدِّرَاسَةِ',lessons:'09–11',page:96,description:'Learn classroom nouns and explore singular and plural forms.',words:make(9,'Classroom',`كِتَابٌ|Book|kitābun
 قَلَمٌ|Pen|qalamun
 دَفْتَرٌ|Notebook|daftarun
